@@ -173,7 +173,7 @@ def tabel(df, tinggi=None):
                 f"<tbody>{baris}</tbody></table></div>", unsafe_allow_html=True)
 
 
-# ---------- Data contoh (SIMULASI) ----------
+# ----------  ----------
 SALES0 = pd.DataFrame({
     "bulan": [f"M{i}" for i in range(1, 13)],
     "permintaan": [3960, 4100, 4020, 4280, 4460, 4400, 4620, 4860, 4760, 5000, 5180, 5100],
