@@ -502,4 +502,4 @@ else:
 
 st.divider()
 st.markdown('<div class="footer">Dikembangkan untuk Capstone Design Project, Teknik Industri, '
-            'Universitas Gunadarma. Data contoh adalah simulasi.</div>', unsafe_allow_html=True)
+            'Universitas Gunadarma.</div>', unsafe_allow_html=True)
